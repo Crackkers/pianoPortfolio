@@ -118,3 +118,6 @@
 .bio-affiliation a span{color:var(--walnut);font:12px var(--sans)}
 .bio-affiliation img{display:block;width:100%;height:auto;max-height:140px;object-fit:contain;mix-blend-mode:multiply}
 @media(max-width:680px){.bio-affiliation{grid-template-columns:minmax(0,1fr) minmax(100px,31%);gap:14px;margin-top:24px;padding-top:18px}.bio-affiliation a{font-size:16px}.bio-affiliation img{max-height:115px}}
+/* Obramowanie hover dotyczy kafelków listy filmów, nie wyróżnionego playera. */
+.video-grid .media-card{transition:border-color .25s ease}
+.video-grid .media-card:hover,.video-grid .media-card:focus-within{border-color:var(--walnut)}

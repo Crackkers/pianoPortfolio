@@ -1,8 +1,8 @@
 ﻿/* Centralny katalog treści. ID służą do łączenia materiałów między sekcjami. */
 const portfolioData = {
   videos: [
-    { id: 'video-competition-performance', title: 'Występ na konkursie', category: 'competition', provider: 'youtube', source: 'https://youtu.be/qOIu_mDq7So', thumbnail: 'files/video/miniatures/wystep na konkursie.jpg', description: 'Nagranie występu konkursowego.', relatedAchievementIds: [] },
-    { id: 'video-piano-performance', title: 'Występ przy fortepianie', category: 'concert', provider: 'youtube', source: 'https://www.youtube.com/watch?v=tyUT7_3k7fY', thumbnail: 'files/video/miniatures/wystep.jpg', description: 'Nagranie występu przy fortepianie.', relatedAchievementIds: [] }
+    { id: 'video-competition-performance', title: 'Występ na konkursie', category: 'competition', provider: 'youtube', source: 'https://youtu.be/qOIu_mDq7So', thumbnail: 'https://i.ytimg.com/vi/qOIu_mDq7So/hqdefault.jpg', description: 'Nagranie występu konkursowego.', relatedAchievementIds: [] },
+    { id: 'video-piano-performance', title: 'Występ przy fortepianie', category: 'concert', provider: 'youtube', source: 'https://www.youtube.com/watch?v=tyUT7_3k7fY', thumbnail: 'https://i.ytimg.com/vi/tyUT7_3k7fY/hqdefault.jpg', description: 'Nagranie występu przy fortepianie.', relatedAchievementIds: [] }
   ],
   achievements: [
     { id: 'achievement-placeholder-01', title: 'I Ogólnopolski Turniej Wokalno-Instrumentalny Dzieci „Zakrzów”', category: 'competition', summary: 'I miejsce · 2024', description: 'I miejsce w I Ogólnopolskim Turnieju Wokalno-Instrumentalnym Dzieci „Zakrzów” w 2024 roku.', coverImage: 'files/images/valid/achivement1.jpg', coverAlt: 'Statuetka za I miejsce w turnieju „Zakrzów” 2024', relatedVideoIds: [], mediaIds: ['gallery-placeholder-03'] },
@@ -95,7 +95,7 @@ function animateCardsOpen(grid, cards) {
 }
 function videoSurface(video, featured = false) {
   const canPlay = Boolean(video.source);
-  const thumbnail = video.thumbnail ? `<img class="media-thumbnail" src="${esc(video.thumbnail)}" alt="" loading="lazy" decoding="async">` : '';
+  const thumbnail = video.thumbnail ? `<img class="media-thumbnail" src="${esc(video.thumbnail)}" alt="" loading="eager" fetchpriority="${featured ? 'high' : 'auto'}" decoding="async">` : '';
   return `<div class="media-frame" data-video-frame="${esc(video.id)}">${thumbnail}<span class="media-label">${canPlay ? 'NAGRANIE' : 'NIEDOSTĘPNE'}</span><button class="play-button" type="button" data-play-video="${esc(video.id)}" aria-label="${canPlay ? 'Odtwórz' : 'Nagranie niedostępne'}: ${esc(video.title)}" ${canPlay ? '' : 'disabled'}>${canPlay ? '▶' : '·'}</button></div>`;
 }
 function card(type, item, index) {

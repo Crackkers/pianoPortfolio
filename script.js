@@ -2,7 +2,11 @@
 const portfolioData = {
   videos: [
     { id: 'video-competition-performance', title: 'Występ konkursowy', category: 'competition', provider: 'youtube', source: 'https://youtu.be/qOIu_mDq7So', thumbnail: 'https://i.ytimg.com/vi/qOIu_mDq7So/hqdefault.jpg', relatedAchievementIds: [] },
-    { id: 'video-piano-performance', title: 'Wykonanie pianistyczne', category: 'concert', provider: 'youtube', source: 'https://www.youtube.com/watch?v=tyUT7_3k7fY', thumbnail: 'https://i.ytimg.com/vi/tyUT7_3k7fY/hqdefault.jpg', relatedAchievementIds: [] }
+    { id: 'video-piano-performance', title: 'Wykonanie pianistyczne', category: 'concert', provider: 'youtube', source: 'https://www.youtube.com/watch?v=tyUT7_3k7fY', thumbnail: 'https://i.ytimg.com/vi/tyUT7_3k7fY/hqdefault.jpg', relatedAchievementIds: [] },
+    { id: 'video-performance-3', title: 'Występ na osiemnastce', tag: 'Występ', category: 'concert', provider: 'youtube', source: 'https://youtu.be/Mj1j3X8XbYI', thumbnail: 'https://i.ytimg.com/vi/Mj1j3X8XbYI/hqdefault.jpg', relatedAchievementIds: [] },
+    { id: 'video-carol-contest', title: 'Konkurs kolędniczy', category: 'competition', provider: 'youtube', source: 'https://youtu.be/-5liyWhmd0w', thumbnail: 'https://i.ytimg.com/vi/-5liyWhmd0w/hqdefault.jpg', relatedAchievementIds: [] },
+    { id: 'video-home-performance-vocal-backing', title: 'Wykonanie domowe z podkładem wokalnym', category: 'concert', provider: 'youtube', source: 'https://youtu.be/qLAaPGnoTZA', thumbnail: 'https://i.ytimg.com/vi/qLAaPGnoTZA/hqdefault.jpg', relatedAchievementIds: [] },
+    { id: 'video-artistic-performance', title: 'Występ artystyczny', category: 'concert', provider: 'youtube', source: 'https://youtu.be/z418sbvo_nc', thumbnail: 'https://i.ytimg.com/vi/z418sbvo_nc/hqdefault.jpg', relatedAchievementIds: [] }
   ],
   achievements: [
     { id: 'achievement-placeholder-01', title: 'Turniej „Zakrzów” 2024', category: 'competition', summary: 'I miejsce', description: 'Armin Kocielnik zdobył I miejsce w I Ogólnopolskim Turnieju Wokalno-Instrumentalnym Dzieci „Zakrzów”.', coverImage: 'files/images/valid/achivement1.jpg', coverAlt: 'Statuetka za I miejsce w turnieju „Zakrzów” 2024', relatedVideoIds: [], mediaIds: ['gallery-placeholder-03'] },
@@ -10,17 +14,18 @@ const portfolioData = {
     { id: 'achievement-placeholder-05', title: 'Dwa wyróżnienia specjalne', category: 'award', summary: '„Wolność” · Piosenka Refleksyjna', description: 'Wyróżnienie specjalne w Ogólnopolskim Konkursie Wokalnym „Wolność” (kategoria I) oraz w Ogólnopolskim Konkursie Piosenki Refleksyjnej (kategoria „dzieci do 9. roku życia”).', coverImage: 'files/images/valid/achivement5.jpg', coverAlt: 'Dwa dyplomy za wyróżnienia specjalne w konkursach „Wolność” i Piosenki Refleksyjnej', coverWidth: 1152, coverHeight: 1685, relatedVideoIds: [], mediaIds: ['gallery-placeholder-07'] },
     { id: 'achievement-placeholder-06', title: 'Międzynarodowy Konkurs Wokalno-Instrumentalny „Summer Melody” 2026', category: 'award', summary: 'III miejsce · kategoria instrument', description: 'Konkurs odbył się w Zielonej Górze w listopadzie 2026 roku. Organizatorem była Fundacja Kultura Góra.', coverImage: 'files/images/valid/achivement6.jpg', coverAlt: 'Dyplom za III miejsce w kategorii instrument w konkursie „Summer Melody” 2026', coverWidth: 1024, coverHeight: 1510, relatedVideoIds: [], mediaIds: ['gallery-placeholder-08'] },
     { id: 'achievement-placeholder-03', title: 'Pamiątkowe zdjęcie po konkursie', category: 'other', summary: 'Konkurs Piosenki Refleksyjnej', description: 'Armin z dyplomem po konkursie.', coverImage: 'files/images/valid/achivement3.jpg', coverAlt: 'Pamiątkowe zdjęcie Armina z dyplomem i statuetką po konkursie', relatedVideoIds: [], mediaIds: ['gallery-placeholder-05'] },
-    { id: 'achievement-placeholder-04', title: 'Armin z nagrodą konkursową', category: 'award', summary: 'Uroczystość wręczenia nagród', description: 'Fotografia przedstawiająca Armina z nagrodą podczas uroczystości konkursowej.', coverImage: 'files/images/valid/achivement4.jpg', coverAlt: 'Armin prezentuje nagrodę podczas uroczystości konkursowej', relatedVideoIds: [], mediaIds: ['gallery-placeholder-06'] }
+    { id: 'achievement-placeholder-04', title: 'Armin z nagrodą konkursową', category: 'award', summary: 'Uroczystość wręczenia nagród', description: 'Fotografia przedstawiająca Armina z nagrodą podczas uroczystości konkursowej.', coverImage: 'files/images/valid/achivement4.jpg', coverAlt: 'Armin prezentuje nagrodę podczas uroczystości konkursowej', relatedVideoIds: [], mediaIds: ['gallery-placeholder-06'] },
+    { id: 'achievement-event-kalinowy-dwor', title: 'Występ w domu seniora Kalinowy Dwór', category: 'other', summary: 'Występ muzyczny', description: 'Występ w domu seniora Kalinowy Dwór.', coverImage: 'files/images/valid/event2.jpg', coverAlt: 'Armin grający na keyboardzie podczas występu w domu seniora Kalinowy Dwór', coverWidth: 962, coverHeight: 1388, relatedVideoIds: [], mediaIds: ['gallery-placeholder-09'] }
   ],
-  gallery: Array.from({ length: 8 }, (_, index) => ({
+  gallery: Array.from({ length: 9 }, (_, index) => ({
     id: `gallery-placeholder-${String(index + 1).padStart(2, '0')}`,
-    title: ['Konkurs Kolęd i Pastorałek „Kolędujmy Razem”', 'Dyplom za udział w zajęciach gry na pianinie', 'I miejsce — turniej „Zakrzów” 2024', 'Statuetki z konkursów muzycznych', 'Pamiątkowe zdjęcie po konkursie', 'Armin z nagrodą podczas uroczystości', 'Dwa wyróżnienia specjalne', 'III miejsce — „Summer Melody” 2026'][index],
-    alt: ['Armin podczas Konkursu Kolęd i Pastorałek „Kolędujmy Razem”', 'Dyplom za udział w zajęciach gry na pianinie w roku szkolnym 2025/26', 'Armin prezentuje statuetkę za I miejsce w turnieju „Zakrzów” 2024.', 'Statuetki zdobyte w konkursach muzycznych, w tym „Zakręcone Nutki”.', 'Armin pozuje z dyplomem po konkursie.', 'Armin prezentuje nagrodę podczas uroczystości konkursowej.', 'Dyplomy za wyróżnienia specjalne w konkursach „Wolność” i Piosenki Refleksyjnej', 'Dyplom za III miejsce w kategorii instrument w konkursie „Summer Melody” 2026'][index],
-    category: ['concert', 'event', 'competition', 'award', 'other', 'award', 'award', 'award'][index],
-    relatedAchievementId: index >= 2 ? `achievement-placeholder-${String(index - 1).padStart(2, '0')}` : '',
-    src: ['files/images/valid/gallery1.jpg', 'files/images/valid/gallery2.jpg', 'files/images/valid/achivement1.jpg', 'files/images/valid/achivement2.jpg', 'files/images/valid/achivement3.jpg', 'files/images/valid/achivement4.jpg', 'files/images/valid/achivement5.jpg', 'files/images/valid/achivement6.jpg'][index],
-    width: [1152, 732, 1004, 1152, 1058, 864, 1152, 1024][index],
-    height: [1880, 1499, 1473, 1796, 1760, 1058, 1685, 1510][index]
+    title: ['Konkurs Kolęd i Pastorałek „Kolędujmy Razem”', 'Dyplom za udział w zajęciach gry na pianinie', 'I miejsce — turniej „Zakrzów” 2024', 'Statuetki z konkursów muzycznych', 'Pamiątkowe zdjęcie po konkursie', 'Armin z nagrodą podczas uroczystości', 'Dwa wyróżnienia specjalne', 'III miejsce — „Summer Melody” 2026', 'Występ w domu seniora Kalinowy Dwór'][index],
+    alt: ['Armin podczas Konkursu Kolęd i Pastorałek „Kolędujmy Razem”', 'Dyplom za udział w zajęciach gry na pianinie w roku szkolnym 2025/26', 'Armin prezentuje statuetkę za I miejsce w turnieju „Zakrzów” 2024.', 'Statuetki zdobyte w konkursach muzycznych, w tym „Zakręcone Nutki”.', 'Armin pozuje z dyplomem po konkursie.', 'Armin prezentuje nagrodę podczas uroczystości konkursowej.', 'Dyplomy za wyróżnienia specjalne w konkursach „Wolność” i Piosenki Refleksyjnej', 'Dyplom za III miejsce w kategorii instrument w konkursie „Summer Melody” 2026', 'Armin grający na keyboardzie podczas występu w domu seniora Kalinowy Dwór'][index],
+    category: ['concert', 'event', 'competition', 'award', 'other', 'award', 'award', 'award', 'event'][index],
+    relatedAchievementId: ['', '', 'achievement-placeholder-01', 'achievement-placeholder-02', 'achievement-placeholder-03', 'achievement-placeholder-04', 'achievement-placeholder-05', 'achievement-placeholder-06', 'achievement-event-kalinowy-dwor'][index],
+    src: ['files/images/valid/gallery1.jpg', 'files/images/valid/gallery2.jpg', 'files/images/valid/achivement1.jpg', 'files/images/valid/achivement2.jpg', 'files/images/valid/achivement3.jpg', 'files/images/valid/achivement4.jpg', 'files/images/valid/achivement5.jpg', 'files/images/valid/achivement6.jpg', 'files/images/valid/event2.jpg'][index],
+    width: [1152, 732, 1004, 1152, 1058, 864, 1152, 1024, 962][index],
+    height: [1880, 1499, 1473, 1796, 1760, 1058, 1685, 1510, 1388][index]
   }))
 };
 
@@ -55,6 +60,7 @@ function animateCardsOpen(grid, cards) {
   cards.forEach(card => {
     card.classList.remove('card-enter');
     card.classList.remove('card-collapse');
+    card.classList.remove('card-expand');
     card.removeAttribute('aria-hidden');
     card.inert = false;
     card.style.height = '';
@@ -78,20 +84,23 @@ function animateCardsOpen(grid, cards) {
     card.style.height = '0px';
     card.style.minHeight = '0';
     card.style.overflow = 'hidden';
-    card.classList.add('card-expand');
   });
   grid.offsetHeight;
-  requestAnimationFrame(() => cards.forEach((card, index) => {
-    card.style.height = `${heights[index]}px`;
-  }));
   const duration = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500;
-  window.setTimeout(() => cards.forEach(card => {
-    card.classList.remove('card-expand');
-    // Keep the animated row's minimum at zero so content padding cannot
-    // trigger a second intrinsic-height adjustment when the animation ends.
+  const animations = cards.map((card, index) => card.animate(
+    [{ height: '0px' }, { height: `${heights[index]}px` }],
+    { duration, easing: 'ease', fill: 'both' }
+  ));
+  const finish = () => cards.forEach((card, index) => {
+    card.style.height = `${heights[index]}px`;
+    // Keep the expanded row's minimum at zero to avoid an intrinsic-height
+    // adjustment after the animation finishes.
     card.style.minHeight = '0';
     card.style.overflow = '';
-  }), duration + 40);
+    animations[index].cancel();
+  });
+  if (duration === 0) finish();
+  else window.setTimeout(finish, duration + 40);
 }
 function videoSurface(video, featured = false) {
   const canPlay = Boolean(video.source);
@@ -99,7 +108,7 @@ function videoSurface(video, featured = false) {
   return `<div class="media-frame" data-video-frame="${esc(video.id)}">${thumbnail}<span class="media-label">${canPlay ? 'NAGRANIE' : 'NIEDOSTĘPNE'}</span><button class="play-button" type="button" data-play-video="${esc(video.id)}" aria-label="${canPlay ? 'Odtwórz' : 'Nagranie niedostępne'}: ${esc(video.title)}" ${canPlay ? '' : 'disabled'}>${canPlay ? '▶' : '·'}</button></div>`;
 }
 function card(type, item, index) {
-  if (type === 'videos') return `<article class="media-card card-enter" style="--card-index:${index}">${videoSurface(item)}<div class="card-body"><div class="card-kicker"><span>${esc(categoryNames[item.category])}</span><span>${item.source ? 'NAGRANIE' : 'NIEDOSTĘPNE'}</span></div><h3>${esc(item.title)}</h3></div></article>`;
+  if (type === 'videos') return `<article class="media-card card-enter" style="--card-index:${index}">${videoSurface(item)}<div class="card-body"><div class="card-kicker"><span>${esc(item.tag || categoryNames[item.category])}</span><span>${item.source ? 'NAGRANIE' : 'NIEDOSTĘPNE'}</span></div><h3>${esc(item.title)}</h3>${item.description ? `<p>${esc(item.description)}</p>` : ''}</div></article>`;
   if (type === 'achievements') {
     const cover = item.coverImage
       ? `<img class="achievement-photo" src="${esc(item.coverImage)}" alt="${esc(item.coverAlt)}" width="${item.coverWidth || 1004}" height="${item.coverHeight || 1473}" loading="lazy">`
@@ -187,7 +196,7 @@ function activatePlayer(id) {
     if (video.provider === 'youtube') { const match = video.source.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/); if (match) url = `https://www.youtube.com/embed/${match[1]}?autoplay=1`; }
     if (video.provider === 'vimeo') { const match = video.source.match(/vimeo\.com\/(?:video\/)?(\d+)/); if (match) url = `https://player.vimeo.com/video/${match[1]}?autoplay=1`; }
     if (!url) return;
-    content = `<iframe src="${url}" title="${esc(video.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+    content = `<iframe src="${url}" title="${esc(video.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
   }
   frame.innerHTML = content;
   const localPlayer = frame.querySelector('video');
@@ -274,6 +283,51 @@ document.querySelectorAll('[data-more]').forEach(button => button.addEventListen
       window.setTimeout(() => { button.disabled = false; }, duration + 120);
       return;
     }
+    if (type === 'videos') {
+      const startHeight = grid.getBoundingClientRect().height;
+      const gridBounds = grid.getBoundingClientRect();
+      const measurementGrid = grid.cloneNode(true);
+      [...measurementGrid.children].slice(counts[type]).forEach(card => card.remove());
+      measurementGrid.querySelectorAll('iframe, video').forEach(player => player.remove());
+      measurementGrid.removeAttribute('id');
+      measurementGrid.style.cssText += `;position:fixed;left:-10000px;top:0;width:${gridBounds.width}px;height:auto;overflow:visible;visibility:hidden`;
+      document.body.append(measurementGrid);
+      const endHeight = measurementGrid.getBoundingClientRect().height;
+      measurementGrid.remove();
+
+      grid.style.height = `${startHeight}px`;
+      grid.style.overflow = 'hidden';
+      extraCards.forEach(card => {
+        card.setAttribute('aria-hidden', 'true');
+        card.inert = true;
+      });
+      grid.offsetHeight;
+      const gridAnimation = grid.animate(
+        [{ height: `${startHeight}px` }, { height: `${endHeight}px` }],
+        { duration, easing: 'ease', fill: 'forwards' }
+      );
+      const cardAnimations = extraCards.map(card => card.animate(
+        [
+          { clipPath: 'inset(0 0 0 0)', transform: 'scaleY(1)', transformOrigin: 'top', opacity: 1 },
+          { clipPath: 'inset(0 0 100% 0)', transform: 'scaleY(0)', transformOrigin: 'top', opacity: 0 }
+        ],
+        { duration, easing: 'ease', fill: 'forwards' }
+      ));
+      let collapseFinished = false;
+      const finishCollapse = () => {
+        if (collapseFinished) return;
+        collapseFinished = true;
+        extraCards.forEach(card => card.remove());
+        gridAnimation.cancel();
+        cardAnimations.forEach(animation => animation.cancel());
+        grid.style.height = '';
+        grid.style.overflow = '';
+        button.disabled = false;
+      };
+      gridAnimation.onfinish = finishCollapse;
+      window.setTimeout(finishCollapse, duration + 80);
+      return;
+    }
     extraCards.forEach(card => {
       card.style.height = `${card.getBoundingClientRect().height}px`;
       card.style.minHeight = '0';
@@ -330,21 +384,19 @@ document.querySelectorAll('[data-more]').forEach(button => button.addEventListen
       window.setTimeout(() => { button.disabled = false; }, duration + 120);
       return;
     }
-    const buttonStartTop = type === 'videos' ? null : button.getBoundingClientRect().top;
+    const buttonStartTop = button.getBoundingClientRect().top;
     renderCollection(type, true);
-    if (buttonStartTop !== null) {
-      const buttonEndTop = button.getBoundingClientRect().top;
-      const travel = buttonStartTop - buttonEndTop;
-      if (travel) {
-        const buttonAnimation = button.animate(
-          [
-            { transform: `translateY(${travel}px)` },
-            { transform: 'translateY(0)' }
-          ],
-          { duration, easing: 'ease', fill: 'both' }
-        );
-        buttonAnimation.onfinish = () => buttonAnimation.cancel();
-      }
+    const buttonEndTop = button.getBoundingClientRect().top;
+    const travel = buttonStartTop - buttonEndTop;
+    if (travel) {
+      const buttonAnimation = button.animate(
+        [
+          { transform: `translateY(${travel}px)` },
+          { transform: 'translateY(0)' }
+        ],
+        { duration, easing: 'ease', fill: 'both' }
+      );
+      buttonAnimation.onfinish = () => buttonAnimation.cancel();
     }
     window.setTimeout(() => { button.disabled = false; }, duration + 40);
   }

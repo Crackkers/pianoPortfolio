@@ -22,7 +22,6 @@
 .card-collapse{transition:height .5s ease,opacity .3s ease,border-width .5s ease,padding .5s ease;box-sizing:border-box}@media(prefers-reduced-motion:reduce){.card-collapse{transition:none}}
 
 
-.card-expand{transition:height .5s ease;box-sizing:border-box}@media(prefers-reduced-motion:reduce){.card-expand{transition:none}}
 
 
 .achievement-card .abstract-cover{display:grid;flex:0 0 auto;width:100%;margin:0;line-height:1;align-self:stretch}

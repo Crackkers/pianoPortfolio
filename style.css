@@ -120,3 +120,5 @@
 /* Obramowanie hover dotyczy kafelków listy filmów, nie wyróżnionego playera. */
 .video-grid .media-card{transition:border-color .25s ease}
 .video-grid .media-card:hover,.video-grid .media-card:focus-within{border-color:var(--walnut)}
+.hero-school-logo{display:block;width:138px;height:110px;margin-top:24px;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:680px){.hero-school-logo{width:120px;height:96px;margin-top:20px}}
